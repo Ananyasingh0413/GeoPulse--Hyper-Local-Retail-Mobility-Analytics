@@ -112,3 +112,18 @@ These findings are based on synthetic GPS observations and do not represent veri
 ## 8. Project Goal
 
 The main goal of GeoPulse is to transform GPS mobility data into meaningful retail insights that help understand store locations, movement patterns, and potential retail opportunities.
+## Interactive Geospatial Visualization
+
+Created an interactive GeoPulse map using Python and Folium.
+
+### Features
+- Visualized 100 sample GPS device locations.
+- Displayed 5 retail store locations.
+- Added 500-meter catchment circles around stores.
+- Integrated Esri World Street Map tiles.
+- Added interactive markers and popups.
+
+### Output
+`outputs/geopulse_interactive_map.html`
+
+The map provides an interactive view of sample GPS locations and retail store catchment areas.
