@@ -1,0 +1,6 @@
+StoreName,Unique_Visitors,Performance_Status,Business_Recommendation
+Store A,1,Visitors detected,Continue monitoring visitor activity
+Store C,1,Visitors detected,Continue monitoring visitor activity
+Store D,1,Visitors detected,Continue monitoring visitor activity
+Store E,1,Visitors detected,Continue monitoring visitor activity
+Store B,0,No visitors within 500m,Review location reach and nearby customer activity
