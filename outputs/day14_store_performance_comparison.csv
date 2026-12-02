@@ -1,0 +1,6 @@
+StoreID,StoreName,Unique_Visitors,Performance_Rank,Visitor_Percentage
+S001,Store A,1,1,25.0
+S002,Store B,0,2,0.0
+S003,Store C,1,1,25.0
+S004,Store D,1,1,25.0
+S005,Store E,1,1,25.0
