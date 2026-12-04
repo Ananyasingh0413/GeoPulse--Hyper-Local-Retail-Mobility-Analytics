@@ -1,0 +1,11 @@
+Store_1,Store_2,Distance_Meters
+Store A,Store B,3676.13
+Store A,Store C,5362.39
+Store A,Store D,5324.42
+Store A,Store E,8985.93
+Store B,Store C,4857.13
+Store B,Store D,6261.42
+Store B,Store E,8265.66
+Store C,Store D,10268.43
+Store C,Store E,3677.01
+Store D,Store E,13940.87
