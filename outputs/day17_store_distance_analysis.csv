@@ -1,0 +1,11 @@
+Store_1,Store_2,Distance_Meters,Catchment_Overlap
+Store A,Store B,3676.13,False
+Store A,Store C,5362.39,False
+Store A,Store D,5324.42,False
+Store A,Store E,8985.93,False
+Store B,Store C,4857.13,False
+Store B,Store D,6261.42,False
+Store B,Store E,8265.66,False
+Store C,Store D,10268.43,False
+Store C,Store E,3677.01,False
+Store D,Store E,13940.87,False

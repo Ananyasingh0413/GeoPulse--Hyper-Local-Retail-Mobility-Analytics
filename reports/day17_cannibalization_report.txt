@@ -1,0 +1,39 @@
+
+GEOPULSE - DAY 17
+STORE CANNIBALIZATION ANALYSIS
+================================
+
+1. PROJECT OVERVIEW
+Today's analysis evaluates geographical competition
+between five retail stores.
+
+2. DATASET
+GPS Records: 100
+Store Locations: 5
+Spatial Records: 500
+Store Pairs Analysed: 10
+
+3. KEY FINDINGS
+Total Catchment Overlaps: 0
+Closest Stores: Store A and Store B
+Closest Distance: 3676.13 meters
+Farthest Stores: Store D and Store E
+Farthest Distance: 13940.87 meters
+
+4. BUSINESS INSIGHTS
+No geographical catchment overlap was detected
+using a 500-meter radius for each store.
+
+The results suggest low geographical
+cannibalization risk under this model.
+
+5. CONCLUSION
+The five stores have separate geographical
+catchment areas based on the current analysis.
+
+Further sales and customer transaction data
+would be required to measure actual
+business cannibalization.
+
+================================
+END OF DAY 17 REPORT
