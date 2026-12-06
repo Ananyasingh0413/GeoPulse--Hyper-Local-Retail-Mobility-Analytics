@@ -1,0 +1,24 @@
+
+DAY 18 - ADVANCED RETAIL INSIGHTS
+=================================
+
+1. Store Overview
+Total Stores: 5
+Active Stores: 4
+Inactive Stores: 1
+
+2. Catchment Performance
+Total Devices Within 500m: 4
+Store Activation Rate: 80.00%
+
+3. Business Insights
+- 80% of stores have devices within their 500m catchment.
+- Store A, C, D and E have 1 device each.
+- Store B has no devices within its 500m catchment.
+- Four active stores are tied in catchment performance.
+
+4. Recommendation
+Investigate Store B's catchment area and evaluate its location
+and customer accessibility before making business decisions.
+
+Note: Findings are based on the available synthetic GPS dataset.
