@@ -2,128 +2,232 @@
 
 ## 1. Project Overview
 
-GeoPulse is a Retail Mobility Analytics project that uses GPS location data to understand movement patterns and identify retail store catchment areas.
+GeoPulse is a 20-day Hyper-Local Retail Mobility Analytics project that analyzes synthetic GPS mobility data to understand device movement, retail store catchment areas, store performance and spatial proximity.
 
-The project aims to convert location-based data into useful insights that can support retail store planning and business decisions.
+The project uses Python-based data analysis, geospatial calculations, visualization and automated testing to generate insights for retail location planning.
 
 ## 2. Project Objectives
 
-- Generate synthetic GPS mobility data.
-- Analyze device locations around retail stores.
-- Identify devices within a 500-meter store radius.
-- Perform geospatial distance calculations.
-- Prepare data for hourly unique visitor analysis.
+- Generate and validate synthetic GPS mobility data.
+- Analyze device proximity to retail stores.
+- Identify devices within a 500-meter catchment radius.
+- Perform spatial distance calculations.
+- Analyze store performance and customer movement patterns.
+- Develop a reusable spatial analysis pipeline.
+- Generate structured analytical reports and visualizations.
 
 ## 3. Technology Stack
 
-**Currently Used:**
+### Technologies Used
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Folium
 - Jupyter Notebook
+- Pytest
 - Git and GitHub
 
-**Planned Technologies:**
+### Additional Project Architecture / Planned Technologies
 - Snowflake
 - PySpark
 - Apache Sedona
 - dbt
 - SQL
 
-## 4. Week 1: GPS Data Generation and Analysis
+Note: The additional technologies are part of the planned architecture and should not be considered implemented unless supported by project code.
 
-During Week 1, a synthetic GPS dataset was created using Python.
+## 4. Dataset Overview
 
-The dataset contains:
-- DeviceID
-- Lat
-- Long
-- Timestamp
-
-### Dataset Details
-
-- Total GPS Records: 100
-- Total Sample Stores: 5
+- GPS Records: 100
+- Retail Stores: 5
+- Device-Store Comparisons: 500
 - Missing Values: 0
 - Duplicate Records: 0
 
-### Data Quality Validation
+GPS dataset fields include DeviceID, Lat, Long and Timestamp.
 
-The dataset was checked for missing values, duplicate records, and valid latitude and longitude ranges.
+## 5. Week 1 – GPS Data Generation and Analysis
 
-All 100 records passed the initial data quality checks.
+- Generated synthetic GPS mobility records.
+- Performed exploratory data analysis.
+- Checked missing values and duplicate records.
+- Validated GPS coordinate ranges.
+- Prepared datasets for spatial analysis.
 
-## 5. Week 2: Spatial Catchment Analysis
+## 6. Week 2 – Spatial Catchment Analysis
 
-During Week 2, spatial analysis was performed to identify GPS devices located within a 500-meter radius of retail stores.
+Implemented geographical distance calculations using the Haversine formula.
 
-The Haversine formula was implemented in Python to calculate geographical distances between GPS coordinates.
-
-### Analysis Details
-
-- GPS Records Analyzed: 100
-- Retail Stores Analyzed: 5
-- Total Device-Store Comparisons: 500
 - Catchment Radius: 500 meters
-- Devices Within 500m: 4
-- Missing Values in Spatial Results: 0
+- Total Comparisons: 500
+- Records Within 500m: 4
+- Records Outside 500m: 496
 
-### Store-wise Catchment Summary
+### Store-wise Results
 
-| Store | Unique Devices Within 500m | GPS Visits |
-|---|---:|---:|
-| Store A | 1 | 1 |
-| Store B | 0 | 0 |
-| Store C | 1 | 1 |
-| Store D | 1 | 1 |
-| Store E | 1 | 1 |
+| Store | Devices Within 500m |
+|---|---:|
+| Store A | 1 |
+| Store B | 0 |
+| Store C | 1 |
+| Store D | 1 |
+| Store E | 1 |
+
+## 7. Week 3 – Advanced Retail Analytics
+
+Activities included:
+
+- Store visitor comparison.
+- Store performance analysis.
+- Customer movement analysis.
+- Multi-store visitor analysis.
+- Store distance analysis.
+- Store cannibalization analysis.
+- Advanced retail insights.
 
 ### Key Findings
 
-- Four GPS observations were found within the 500-meter catchment areas.
-- Store B had no nearby GPS observations.
-- All five stores were included in the analysis.
-- All 500 device-store distance comparisons were completed successfully.
-- No missing values were found in the spatial analysis output.
+- Four stores recorded GPS proximity matches.
+- Store B recorded no matches within 500 meters.
+- Multi-store visitor analysis found 0 multi-store visitors in the available sample.
+- Store A, C, D and E each recorded one catchment match.
 
-These findings are based on synthetic GPS observations and do not represent verified customer visits.
+## 8. Week 4 – Pipeline and Final Integration
 
-## 6. Project Files
+- Developed a modular Python spatial catchment pipeline.
+- Generated structured CSV and JSON outputs.
+- Created catchment summaries.
+- Generated pipeline execution summaries.
+- Prepared spatial validation reports.
+- Completed project testing and documentation.
 
-| File Name | Description |
-|---|---|
-| GeoPulse_Week1_GPS_Analysis.ipynb | Week 1 GPS data generation and analysis |
-| 03_spatial_catchment_analysis.ipynb | Week 2 spatial catchment analysis |
-| geopulse_gps_data.csv | Synthetic GPS dataset |
-| geopulse_store_locations.csv | Sample retail store locations |
-| geopulse_catchment_analysis.csv | Initial catchment results |
-| geopulse_spatial_analysis.csv | Detailed device-store distance analysis |
-| geopulse_spatial_summary.csv | Store-wise spatial summary |
+### Day 19 Outputs
 
-## 7. Upcoming Work
+- outputs/day19_catchment_summary.csv
+- outputs/day19_pipeline_summary.json
+- outputs/day19_spatial_analysis.csv
+- outputs/day19_validation_report.json
 
-- Load GPS data into Snowflake GEOGRAPHY tables.
-- Perform spatial analysis using PySpark and Apache Sedona.
-- Develop 500-meter spatial joins.
-- Build hourly unique visitor models using dbt.
-- Validate and document analytical results.
+### Day 20 Final Reports
 
-## 8. Project Goal
+- reports/day19_catchment_pipeline_report.md
+- reports/day20_final_project_report.md
 
-The main goal of GeoPulse is to transform GPS mobility data into meaningful retail insights that help understand store locations, movement patterns, and potential retail opportunities.
-## Interactive Geospatial Visualization
+## 9. Automated Testing
 
-Created an interactive GeoPulse map using Python and Folium.
+The project includes automated tests using Pytest.
 
-### Features
-- Visualized 100 sample GPS device locations.
-- Displayed 5 retail store locations.
-- Added 500-meter catchment circles around stores.
-- Integrated Esri World Street Map tiles.
-- Added interactive markers and popups.
+| Test Category | Tests Passed |
+|---|---:|
+| Catchment Analysis | 3 |
+| GPS Validation | 3 |
+| Store Validation | 3 |
+| Total | 9/9 |
 
-### Output
-`outputs/geopulse_interactive_map.html`
+Run tests using:
 
-The map provides an interactive view of sample GPS locations and retail store catchment areas.
+```bash
+python -m pytest -v
+```
+
+All 9 automated tests passed successfully.
+
+## 10. Interactive Geospatial Visualization
+
+Created an interactive map using Folium.
+
+Features:
+- GPS device location markers.
+- Five retail store locations.
+- 500-meter catchment circles.
+- Interactive markers and popups.
+- Esri World Street Map tiles.
+
+Output: `outputs/geopulse_interactive_map.html`
+
+## 11. Project Structure
+
+```text
+GeoPulse/
+├── data/
+├── dbt/
+├── notebooks/
+├── outputs/
+├── reports/
+├── sql/
+├── src/
+│   └── geopulse/
+│       ├── catchment.py
+│       ├── config.py
+│       ├── data_loader.py
+│       ├── pipeline.py
+│       ├── store_validation.py
+│       └── validation.py
+├── tests/
+│   ├── test_catchment.py
+│   ├── test_gps_validation.py
+│   └── test_store_validation.py
+├── README.md
+└── pytest.ini
+```
+
+## 12. Limitations
+
+- The project uses synthetic GPS observations.
+- The sample contains only 100 GPS records.
+- Proximity matches do not establish actual customer visits.
+- Larger real-world datasets would be required for reliable commercial decisions.
+- Snowflake, PySpark, Apache Sedona and dbt are planned extensions unless separately implemented.
+
+## 13. Conclusion
+
+GeoPulse demonstrates how Python, geospatial distance calculations, data validation, customer movement analysis and visualization can support hyper-local retail mobility analytics.
+
+The 20-day project brings together data preparation, spatial analysis, retail insights, pipeline development, automated testing and final documentation.
+
+**Final Testing Result: 9/9 Tests Passed.**
+
+
+## Final Interactive Dashboard
+
+GeoPulse includes an interactive retail mobility dashboard developed using Streamlit.
+
+### Dashboard Features
+- Executive overview with key performance indicators
+- Interactive 3D H3 hexagonal heatmap using PyDeck
+- GPS activity visualization
+- Store-wise performance analysis
+- 500-meter catchment analysis
+- Store-to-store distance analysis
+- Date, hour and store filters
+- Business insights based on spatial analysis
+
+### Technology Stack
+- Python
+- Pandas and NumPy
+- Streamlit
+- PyDeck
+- H3
+- Plotly
+- Folium
+- Pytest
+
+### Run the Dashboard
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the local URL displayed in the terminal.
+
+### Data Disclaimer
+This project uses synthetic GPS data for demonstration and analysis. Geographic proximity does not confirm actual store visits or purchases.

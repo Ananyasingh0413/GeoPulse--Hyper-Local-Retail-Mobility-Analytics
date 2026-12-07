@@ -1,0 +1,9 @@
+{
+    "status": "SUCCESS",
+    "total_gps_records": 100,
+    "total_stores": 5,
+    "total_spatial_records": 500,
+    "devices_within_500m": 4,
+    "stores_analyzed": 5,
+    "output_directory": "C:\\Users\\HP\\GeoPulse--Hyper-Local-Retail-Mobility-Analytics\\outputs"
+}

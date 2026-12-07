@@ -1,0 +1,37 @@
+{
+    "gps_validation": {
+        "missing_columns": [],
+        "missing_values": {
+            "DeviceID": 0,
+            "Lat": 0,
+            "Long": 0,
+            "Timestamp": 0
+        },
+        "duplicate_rows": 0,
+        "non_numeric_latitudes": 0,
+        "invalid_latitudes": 0,
+        "non_numeric_longitudes": 0,
+        "invalid_longitudes": 0,
+        "invalid_timestamps": 0,
+        "empty_device_ids": 0
+    },
+    "store_validation": {
+        "missing_columns": [],
+        "missing_values": {
+            "StoreID": 0,
+            "StoreName": 0,
+            "Lat": 0,
+            "Long": 0
+        },
+        "duplicate_rows": 0,
+        "duplicate_store_ids": 0,
+        "empty_store_ids": 0,
+        "empty_store_names": 0,
+        "non_numeric_latitudes": 0,
+        "invalid_latitudes": 0,
+        "non_numeric_longitudes": 0,
+        "invalid_longitudes": 0
+    },
+    "status": "PASSED",
+    "issues": []
+}
